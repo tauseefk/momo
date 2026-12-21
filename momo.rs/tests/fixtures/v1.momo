@@ -1,0 +1,36 @@
+{
+  "format": "momo-post",
+  "version": 1,
+  "stamp": {
+    "size": [1248, 1008],
+    "paper": "#FFEBC2",
+    "drawing": {
+      "strokes": [
+        {
+          "tool": "pen",
+          "ink": "#05343B",
+          "diameter": 8.0,
+          "points": [[432.0, 166.5]]
+        },
+        {
+          "tool": "pen",
+          "ink": "#F15F72",
+          "diameter": 40.0,
+          "points": [[140.0, 320.5], [310.25, 320.5], [754.0, 320.5]]
+        },
+        {
+          "tool": "eraser",
+          "diameter": 18.0,
+          "points": [[310.25, 180.0], [310.25, 480.0]]
+        },
+        {
+          "tool": "pen",
+          "ink": "#87B6FF",
+          "diameter": 8.0,
+          "points": [[310.25, 320.5], [410.0, 420.0]]
+        }
+      ]
+    },
+    "border": "postage-v1"
+  }
+}

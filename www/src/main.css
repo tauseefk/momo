@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background:
+    #e2ebff
+    radial-gradient(circle at 10px 10px, #bdccec 1.25px, transparent 1.5px) 0 0
+    / 21px 21px;
+}
+
+body > canvas {
+  position: fixed;
+  inset: 0;
+}
+
+#drawing {
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.brush > canvas {
+  cursor: none;
+}
+
+#status {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  display: grid;
+  place-content: center;
+  padding: 24px;
+  color: #50343b;
+  font:
+    700 18px / 1.4 system-ui,
+    sans-serif;
+  text-align: center;
+  text-wrap: balance;
+}

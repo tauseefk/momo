@@ -1,0 +1,12 @@
+[package]
+name = "momo-storybook"
+version = "0.1.0"
+edition = "2024"
+license.workspace = true
+publish = false
+
+[dependencies]
+gpui.workspace = true
+gpui_platform = { workspace = true, features = ["font-kit", "runtime_shaders"] }
+image.workspace = true
+momo-ui.workspace = true
